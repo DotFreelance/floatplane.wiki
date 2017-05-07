@@ -1,6 +1,6 @@
 <br>
 
-*As written after tech decisions and proof of concept prototype has been created, as of v0.1.0-prototype.*
+*Written after tech decisions and proof of concept prototype have been created, as of v0.1.0-prototype.*
 
 ### General Plan
 
