@@ -59,3 +59,21 @@
 
 1. **Spawning system.** Building the proper object-oriented system and ensuring it is performant.
 
+### Player Attacking System
+
+1. Player presses attack.
+1. Attack toggles `attacking` variable, which disables movement.
+1. Tongue proceeds, hit detection is run on each "step" of the tongue.
+    1. **HIT**: call `eat(insect)` on Player. Restore player movement.
+    1. **MISS**: Restore player movement.
+
+### Wasp Attacking System
+
+1. `play()` runs hit detection on player and all wasps. If hit detected, game ends.
+
+### Insect Movement System
+
+1. Call `moveRandom()` on Insect.
+    1. Generate random direction and turn that way.
+    1. Set velocity based on own property `velocity`.
+1. If period of time for pathing passes, or insect becomes constrained, call `moveRandom()` again.
