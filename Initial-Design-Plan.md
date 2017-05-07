@@ -43,5 +43,19 @@
 
 1. Sprite animation.
 
+1. Sound.
+    - Sound effects.
+    - Background music.
+
 ### Potential Challenges
+
+1. **Obtaining art & sound.** Licensing is the primary challenge here.
+
+1. **Hit-detection.** A little bit of geometry. The main concern is how to handle firing: projectile is probably better for game challenge, but hitscan is easier to program.
+
+1. **Handling unique usernames (does it matter?)** Likely this won't be addressed, as the high score system will be similar to arcade name entry. Incentive to not use another's name is to use your own to reflect your high score.
+
+1. **AI control system.** This won't follow advanced AI principles, it will likely be a simple randomness system with constraints.
+
+1. **Spawning system.** Building the proper object-oriented system and ensuring it is performant.
 
