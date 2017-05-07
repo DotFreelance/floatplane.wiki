@@ -61,7 +61,7 @@
 
 ### Player Attacking System
 
-1. Player presses attack.
+1. Player presses attack. `attack()` is called.
 1. Attack toggles `attacking` variable, which disables movement.
 1. Tongue proceeds, hit detection is run on each "step" of the tongue.
     1. **HIT**: call `eat(insect)` on Player. Restore player movement.
