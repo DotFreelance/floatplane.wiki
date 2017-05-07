@@ -25,23 +25,25 @@
 
 ## Desired Features
 
-1. Moving player, ARROW KEY or WASD control. Rotation to match direction.
+_Note: P# is the priority ToDo number. MVP marked items are part of the Minimum Viable Product._
+
+1. Moving player, ARROW KEY or WASD control. Rotation to match direction. **[P1 - MVP]**
     - Constraint to within play area.
     - Tongue attacking, limited range. Hit-scan or projectile? (Apply hit detection.)
 
-1. Custom or freely available sprites for `frog`, `low-points insect`, `high-points insect`, and `danger insect`.
+1. Custom or freely available sprites for `frog`, `low-points insect`, `high-points insect`, and `danger insect`. **[P1 - MVP]**
 
-1. Interesting backdrop for game field.
+1. Interesting backdrop for game field. **[P2]**
 
-1. Spawn-able insects.
+1. Spawn-able insects. **[P1 - MVP]**
     - Primitive AI control.
 
-1. Score system.
+1. Score system. **[P1 - MVP]**
 
-1. High score tracking.
+1. High score tracking. **[P1 - MVP]**
     - Entry of username for high scores.
 
-1. Sprite animation.
+1. Sprite animation. **[P3]**
 
 1. Sound.
     - Sound effects.
