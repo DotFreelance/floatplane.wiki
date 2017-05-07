@@ -2,7 +2,7 @@
 
 *Written after tech decisions and proof of concept prototype have been created, as of v0.1.0-prototype.*
 
-### General Plan
+## General Plan
 
 - A frog you can control.
   - Move around the map, "attack" with tongue to eat an insect.
@@ -11,7 +11,7 @@
 - Points are awarded for successfully eating non-harmful insects.
 - The back-end server maintains a scoreboard of high scores.
 
-### Tech Decisions
+## Tech Decisions
 
 1. [**Node.js:**](https://nodejs.org/en/) chosen because it is a requirement. In future, may choose to develop over socket.io for real-time communication.
 
@@ -23,7 +23,7 @@
 
 1. [MongoDB](https://www.mongodb.com)/[CassandraDB](http://cassandra.apache.org): As a pure storage medium for JSON, this suits us. We don't need much if anything for relational structure.
 
-### Desired Features
+## Desired Features
 
 1. Moving player, ARROW KEY or WASD control. Rotation to match direction.
     - Constraint to within play area.
@@ -47,7 +47,7 @@
     - Sound effects.
     - Background music.
 
-### Potential Challenges
+## Potential Challenges
 
 1. **Obtaining art & sound.** Licensing is the primary challenge here.
 
@@ -58,6 +58,8 @@
 1. **AI control system.** This won't follow advanced AI principles, it will likely be a simple randomness system with constraints.
 
 1. **Spawning system.** Building the proper object-oriented system and ensuring it is performant.
+
+## Game Systems
 
 ### Player Attacking System
 
