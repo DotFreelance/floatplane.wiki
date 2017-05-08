@@ -21,7 +21,7 @@
 
 1. [**Pixi.js:**](http://www.pixijs.com/) A framework to build on WebGL. Makes it easy to build a 2D sprite game. Also falls back to plain Canvas in the event the browser doesn't support WebGL.
 
-1. [MongoDB](https://www.mongodb.com)/[CassandraDB](http://cassandra.apache.org): As a pure storage medium for JSON, this suits us. We don't need much if anything for relational structure.
+1. [**MongoDB**](https://www.mongodb.com)/[**CassandraDB**](http://cassandra.apache.org): As a pure storage medium for JSON, this suits us. We don't need much if anything for relational structure.
 
 ## Desired Features
 
