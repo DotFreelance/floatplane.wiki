@@ -45,7 +45,7 @@ _Note: P# is the priority ToDo number. MVP marked items are part of the Minimum 
 
 1. Sprite animation. **[P3]**
 
-1. Sound.
+1. Sound. **[P3]**
     - Sound effects.
     - Background music.
 
